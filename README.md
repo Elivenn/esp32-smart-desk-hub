@@ -14,6 +14,10 @@ A small desk assistant I made with an ESP32, OLED screen, DHT11 sensor, buzzer, 
   - Long press starts or pauses the Pomodoro timer.
 - **Web Page:** Updates the clock, sensor values, and timer live without refreshing the page, and lets me control everything from my browser.
 
+## OLED Screens
+
+![OLED Screens](./assets/oled_screens.png)
+
 ## Setup
 
 ![Hardware Setup](./assets/setup.jpg)
